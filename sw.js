@@ -2,10 +2,10 @@
 // Network first, so updates arrive right away (GitHub Pages would otherwise let devices
 // reuse files for 10 minutes); the cache is only a fallback. Sync calls to api.github.com
 // are on another origin and are never touched.
-const CACHE = 'jdm-v1';
+const CACHE = 'jdm-v2';
 const SHELL = [
   './', './index.html', './app.js', './data.json', './manifest.webmanifest', './ruche.png',
-  './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/favicon-32.png',
+  './icons/app-180.png', './icons/app-192.png', './icons/app-512.png', './icons/favicon-32.png',
 ];
 
 self.addEventListener('install', (e) => {
