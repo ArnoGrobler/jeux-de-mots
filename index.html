@@ -75,10 +75,9 @@ svg.ic{display:block;width:100%;height:100%}img.ic{display:block;width:100%;heig
 .kb{width:100%;padding:8px 5px 12px;display:flex;flex-direction:column;gap:7px;flex:none}
 .kb div{display:flex;gap:5px;justify-content:center}
 .kb button{flex:1;max-width:46px;height:56px;border-radius:5px;background:var(--key);font-weight:700;font-size:19px;text-transform:uppercase}
-/* installed on a phone the keyboard sits in the screen's rounded corners: the bottom-row outer keys follow that curve */
+/* installed on a phone the keyboard would sit in the screen's rounded corners: lift it clear of them (34px = iPhone home-indicator inset) */
 @media (display-mode:standalone) and (max-width:759px) and (pointer:coarse){
-.kb>div:last-child>button:first-child{border-bottom-left-radius:calc(100% - 5px) 44px}
-.kb>div:last-child>button:last-child{border-bottom-right-radius:calc(100% - 5px) 44px}
+.kb{padding-bottom:34px}
 }
 .kb button.w{max-width:70px;flex:1.6;font-size:12px}.kb button.ok{background:var(--ok);color:#fff}.kb button.mid{background:var(--mid);color:#fff}.kb button.no{background:var(--no);color:#fff}
 .endbar{width:100%;flex:none;padding:18px 16px 34px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;min-height:150px;justify-content:center}
