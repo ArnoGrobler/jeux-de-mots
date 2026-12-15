@@ -8,7 +8,8 @@ This folder is a static site. Nothing needs building.
 
 - `index.html`, `app.js`: the app
 - `data.json`: all 62 days of puzzles, clues and word lists
-- `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `favicon-32.png`: home-screen and browser icons
+- `manifest.webmanifest`, `icons/` (apple-touch-icon, 192, 512, favicon): home-screen and browser icons
+- `sw.js`: service worker, so iOS treats the site as a web app; always fetches fresh files first
 - `ruche.png`: La Ruche game icon
 - `appicon.png`: icon used only when the app runs inside the Claude desktop app
 - `.nojekyll`: tells GitHub Pages to serve the files as they are
